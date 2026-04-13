@@ -78,7 +78,7 @@ export default function MattLabPage() {
 
           {/* Tech stack pills */}
           <div className="flex flex-wrap gap-2 mt-6">
-            {["Jetpack Compose", "Kotlin", "Material 3", "Next.js API", "Claude AI", "Prisma", "DEXA"].map((tag) => (
+            {["Jetpack Compose", "Kotlin", "Material 3", "Next.js API", "Claude AI", "Prisma"].map((tag) => (
               <span
                 key={tag}
                 className="text-xs font-medium bg-white/5 text-gray-300 border border-white/10 rounded-full px-3 py-1"
