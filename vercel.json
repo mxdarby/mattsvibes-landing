@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/((?!assets|mattlab/).*)", "destination": "/index.html" }
+  ]
+}
